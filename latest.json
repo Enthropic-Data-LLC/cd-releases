@@ -1,9 +1,9 @@
 {
   "schema": "cd-release/1",
   "origin": "https://app.cellulardefense.net",
-  "sequence": 19,
-  "commit": "f37f49c40dc2f0a57fb933495561221047346021",
-  "released_at": "2026-11-25T10:47:54Z",
+  "sequence": 20,
+  "commit": "ae4fc7ca2044d20fdc17a3b0e280b05945769ca4",
+  "released_at": "2026-12-12T14:07:58Z",
   "csp": "default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; worker-src 'self' blob:; connect-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; frame-ancestors 'none'",
   "files": {
     "/": "1af68d3eec3ab8946be0a0599b1cdfa90405fa7b8fbda74f608be218ba175bf1",
